@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://boacyge6ow3nu"]
+
+[ext_resource type="Script" uid="uid://cta3fufafw326" path="res://scripts/journey_map_marcus.gd" id="1_lxmlr"]
+[ext_resource type="Texture2D" uid="uid://cpa46hjtjtdhi" path="res://ChatGPT Image May 31, 2026, 07_54_32 PM.png" id="2_7ue61"]
+[ext_resource type="AudioStream" uid="uid://ccaibor6oqlnd" path="res://select_player.wav" id="3_7ue61"]
+[ext_resource type="FontFile" uid="uid://uryllf3ibcga" path="res://PeaberryMono.ttf" id="3_da86h"]
+
+[node name="JourneyMap" type="Control" unique_id=392768853]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lxmlr")
+
+[node name="BackgroundImage" type="Sprite2D" parent="." unique_id=1093360152]
+position = Vector2(359, 639)
+scale = Vector2(0.7838428, 0.8058656)
+texture = ExtResource("2_7ue61")
+
+[node name="Margin" type="MarginContainer" parent="." unique_id=370850841]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBox" type="VBoxContainer" parent="Margin" unique_id=1059357434]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="HeaderRow" type="HBoxContainer" parent="Margin/VBox" unique_id=419539872]
+layout_mode = 2
+
+[node name="BackButton" type="Button" parent="Margin/VBox/HeaderRow" unique_id=461734978]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_da86h")
+text = "← Back"
+
+[node name="Spacer" type="Control" parent="Margin/VBox/HeaderRow" unique_id=805689876]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="DemoAdvanceButton" type="Button" parent="Margin/VBox/HeaderRow" unique_id=163608539]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_da86h")
+text = "Help"
+
+[node name="PathContainer" type="Control" parent="Margin/VBox" unique_id=1473710948]
+unique_name_in_owner = true
+clip_contents = true
+custom_minimum_size = Vector2(0, 320)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="BackButton" type="AudioStreamPlayer" parent="." unique_id=235960180]
+stream = ExtResource("3_7ue61")

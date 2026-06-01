@@ -1,0 +1,10 @@
+res://scenes/character_card.tscn
+res://scripts/home_screen.gd
+res://scripts/character_card.gd
+res://scripts/player.gd
+res://scenes/home_screen.tscn
+res://scenes/player.tscn
+res://scripts/game_state.gd
+res://scenes/journey_map.tscn
+res://scenes/journey_map_marcus.tscn
+res://scripts/journey_map_marcus.gd

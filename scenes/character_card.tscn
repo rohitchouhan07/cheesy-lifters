@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://ce88qf3j66tyo"]
+
+[ext_resource type="Script" uid="uid://bv00db3er1o83" path="res://scripts/character_card.gd" id="1_b148d"]
+[ext_resource type="PackedScene" uid="uid://r0s2cy16tbs8" path="res://scenes/player.tscn" id="2_b148d"]
+[ext_resource type="Texture2D" uid="uid://clvn5r4u5s85g" path="res://ChatGPT Image Apr 26, 2026, 06_22_45 PM.png" id="2_ifdgk"]
+[ext_resource type="FontFile" uid="uid://uryllf3ibcga" path="res://PeaberryMono.ttf" id="4_pdvnu"]
+[ext_resource type="AudioStream" uid="uid://cwe0tcr00a7y7" path="res://powerUp.wav" id="5_dm5g0"]
+[ext_resource type="AudioStream" uid="uid://ccaibor6oqlnd" path="res://select_player.wav" id="6_rim5e"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dm5g0"]
+bg_color = Color(0.16862746, 0.1764706, 0.25882354, 1)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+corner_detail = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rim5e"]
+
+[node name="Control" type="Control" unique_id=1639725287]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_b148d")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=941259484]
+modulate = Color(0.19434929, 0.19434926, 0.19434926, 1)
+position = Vector2(862.99994, 640)
+scale = Vector2(1.1233724, 1.249512)
+texture = ExtResource("2_ifdgk")
+
+[node name="player1" parent="." unique_id=889679300 groups=["character_cards"] instance=ExtResource("2_b148d")]
+position = Vector2(54, 62)
+scale = Vector2(0.25, 0.25)
+
+[node name="player2" parent="." unique_id=1720574325 groups=["character_cards"] instance=ExtResource("2_b148d")]
+position = Vector2(449, 62)
+scale = Vector2(0.25, 0.25)
+
+[node name="player3" parent="." unique_id=1859251710 groups=["character_cards"] instance=ExtResource("2_b148d")]
+position = Vector2(448, 560)
+scale = Vector2(0.25, 0.25)
+
+[node name="player4" parent="." unique_id=745848322 groups=["character_cards"] instance=ExtResource("2_b148d")]
+position = Vector2(68, 559)
+scale = Vector2(0.25, 0.25)
+
+[node name="ContinueButton" type="Button" parent="." unique_id=1251731692]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 52)
+layout_mode = 0
+offset_left = 25.0
+offset_top = 1179.0
+offset_right = 696.99994
+offset_bottom = 1231.0
+theme_override_fonts/font = ExtResource("4_pdvnu")
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxFlat_dm5g0")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rim5e")
+disabled = true
+text = "Begin Journey"
+
+[node name="BeginJourney" type="AudioStreamPlayer" parent="." unique_id=1866265345]
+stream = ExtResource("5_dm5g0")
+
+[node name="SelectPlayer" type="AudioStreamPlayer" parent="." unique_id=1239492187]
+stream = ExtResource("6_rim5e")

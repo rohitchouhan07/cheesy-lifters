@@ -1,0 +1,9 @@
+AudioStreamPlayer
+Sprite2D
+Button
+Label
+ColorRect
+GridContainer
+MarginContainer
+AudioStreamPlayer2D
+CanvasLayer

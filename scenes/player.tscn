@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://r0s2cy16tbs8"]
+
+[ext_resource type="FontFile" uid="uid://uryllf3ibcga" path="res://PeaberryMono.ttf" id="1_3vyb7"]
+[ext_resource type="Script" uid="uid://d22enylrsfdxp" path="res://scripts/player.gd" id="1_g2els"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g2els"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qhqgy"]
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_blend = true
+
+[node name="Node2D" type="Node2D" unique_id=889679300]
+position = Vector2(2, 8)
+script = ExtResource("1_g2els")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2111037977]
+offset_right = 718.0
+offset_bottom = 633.0
+
+[node name="Name" type="Label" parent="." unique_id=1913271802]
+offset_left = 1.0
+offset_top = 669.0
+offset_right = 721.0
+offset_bottom = 828.0
+theme_override_fonts/font = ExtResource("1_3vyb7")
+theme_override_font_sizes/font_size = 60
+text = "Name
+"
+
+[node name="Tagline" type="Label" parent="." unique_id=2063087542]
+offset_left = -1.0
+offset_top = 876.0
+offset_right = 719.0
+offset_bottom = 1045.0
+theme_override_fonts/font = ExtResource("1_3vyb7")
+theme_override_font_sizes/font_size = 60
+text = "Tagline
+"
+
+[node name="Button" type="Button" parent="." unique_id=135363540]
+offset_left = 3.0
+offset_top = 1151.0
+offset_right = 716.0
+offset_bottom = 1261.0
+theme_override_fonts/font = ExtResource("1_3vyb7")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxFlat_g2els")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_qhqgy")
+text = "Select"

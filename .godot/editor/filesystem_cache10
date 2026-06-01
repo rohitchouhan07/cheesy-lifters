@@ -1,0 +1,26 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1780276729
+ChatGPT Image Apr 26, 2026, 06_22_45 PM.png::CompressedTexture2D::5589114413608750262::1777246432::1777246442::1::::<><><>0<>0<>b53299044974210e2a2b4860449d5a6a<>res://.godot/imported/ChatGPT Image Apr 26, 2026, 06_22_45 PM.png-be84f4beab768022d9e558989b4cf220.ctex::
+ChatGPT Image May 31, 2026, 07_54_32 PM.png::CompressedTexture2D::5827490556800708426::1780275272::1780276121::1::::<><><>0<>0<>142405ce7181256ec2e6764cbabc1070<>res://.godot/imported/ChatGPT Image May 31, 2026, 07_54_32 PM.png-a49aa9f6690df2e0413a39bc9d01c18d.ctex::
+icon.svg::CompressedTexture2D::8976864227473663453::1776993103::1776993640::1::::<><><>0<>0<>4df113bfc2b563e3c7d3063d6736f560<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+PeaberryMono.ttf::FontFile::1440348732902810908::1777250666::1777250666::1::::<><><>0<>0<>8928564b3ce2c0446aaeb04cdddf240c<>res://.godot/imported/PeaberryMono.ttf-a0e35dbdb439f0a4bd639895ff3edb09.fontdata::
+Player.tscn::PackedScene::8206953758154163983::1778352487::0::1::::<><><>0<>0<><>::
+powerUp.wav::AudioStreamWAV::6326805425820215488::1777342789::1777342789::1::::<><><>0<>0<>206ee6157cdfde7e885ec4f6178fb4f3<>res://.godot/imported/powerUp.wav-05d0950b50727ba60c7c9faeb696fcb1.sample::
+random.wav::AudioStreamWAV::7601762136548792934::1777253476::1777253498::1::::<><><>0<>0<>400bff3a7707b458b661433f21d5a6ba<>res://.godot/imported/random.wav-eec0da471f3e52e33bfeb2c691d36b13.sample::
+select_player.wav::AudioStreamWAV::4913707339414729449::1780276701::1780276731::1::::<><><>0<>0<>df7c1daf32595ea62438cbb1cfc7e97d<>res://.godot/imported/select_player.wav-92e7284e123db839470f3e0c874bfdd4.sample::
+::res://scenes/::1780276555
+character_card.tscn::PackedScene::5123753747608936722::1780265444::0::1::::<><><>0<>0<><>::uid://bv00db3er1o83::::res://scripts/character_card.gd<>uid://r0s2cy16tbs8::::res://scenes/player.tscn<>uid://clvn5r4u5s85g::::res://ChatGPT Image Apr 26, 2026, 06_22_45 PM.png<>uid://uryllf3ibcga::::res://PeaberryMono.ttf<>uid://cwe0tcr00a7y7::::res://powerUp.wav
+home_screen.tscn::PackedScene::2961257761020013095::1780264531::0::1::::<><><>0<>0<><>::uid://by1y2o1o76mwh::::res://scripts/home_screen.gd<>uid://uryllf3ibcga::::res://PeaberryMono.ttf<>uid://clvn5r4u5s85g::::res://ChatGPT Image Apr 26, 2026, 06_22_45 PM.png<>uid://dgkl588yrvwpy::::res://random.wav<>uid://cwe0tcr00a7y7::::res://powerUp.wav
+journey_map_marcus.tscn::PackedScene::3369229110412227758::1780276555::0::1::::<><><>0<>0<><>::uid://cta3fufafw326::::res://scripts/journey_map_marcus.gd<>uid://cpa46hjtjtdhi::::res://ChatGPT Image May 31, 2026, 07_54_32 PM.png
+main.tscn::PackedScene::216125078599623167::1778029533::0::1::::<><><>0<>0<><>::uid://d1052fuw7ka4v::::res://scripts/main.gd
+map_node.tscn::PackedScene::-1::1776993137::0::1::::<><><>0<>0<><>::res://scripts/map_node.gd
+player.tscn::PackedScene::1245961051348775761::1780264145::0::1::::<><><>0<>0<><>::uid://uryllf3ibcga::::res://PeaberryMono.ttf<>uid://d22enylrsfdxp::::res://scripts/player.gd
+::res://scripts/::1780276555
+character_card.gd::GDScript::3913519222127524246::1780265391::0::1::::<>Control<><>0<>0<><>::
+game_state.gd::GDScript::5944509341320713418::1780265444::0::1::::<>Node<><>0<>0<><>::
+home_screen.gd::GDScript::4126132953045168347::1780255001::0::1::::<>Control<><>0<>0<><>::
+journey_map.gd::GDScript::277853889414259465::1776993108::0::1::::<>Control<><>0<>0<><>::
+main.gd::GDScript::9037651450293640831::1778356446::0::1::::<>Node<><>0<>0<><>::
+map_node.gd::GDScript::7579191717009643142::1776993108::0::1::::<>Control<><>0<>0<><>::
+player.gd::GDScript::9110366390307530065::1780265196::0::1::::<>Node2D<><>0<>0<><>::
+journey_map_marcus.gd::GDScript::6108139459474407525::1780276555::0::1::::<>Control<><>0<>0<><>::

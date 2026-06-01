@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://do6rlgyuyj0r8"]
+
+[node name="Node2D" type="Node2D" unique_id=889679300]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2111037977]
+offset_right = 718.0
+offset_bottom = 633.0
+
+[node name="Name" type="Label" parent="." unique_id=1913271802]
+offset_left = 1.0
+offset_top = 669.0
+offset_right = 721.0
+offset_bottom = 828.0
+text = "Name
+"
+
+[node name="Tagline" type="Label" parent="." unique_id=2063087542]
+offset_left = -1.0
+offset_top = 867.0
+offset_right = 719.0
+offset_bottom = 1026.0
+text = "tagline"
+
+[node name="Button" type="Button" parent="." unique_id=135363540]
+offset_left = 3.0
+offset_top = 1151.0
+offset_right = 716.0
+offset_bottom = 1261.0
+text = "Select"
