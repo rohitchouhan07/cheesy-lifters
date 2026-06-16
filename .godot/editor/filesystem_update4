@@ -1,10 +1,9 @@
-res://scenes/character_card.tscn
-res://scripts/home_screen.gd
-res://scripts/character_card.gd
-res://scripts/player.gd
-res://scenes/home_screen.tscn
-res://scenes/player.tscn
-res://scripts/game_state.gd
-res://scenes/journey_map.tscn
 res://scenes/journey_map_marcus.tscn
 res://scripts/journey_map_marcus.gd
+res://scripts/station.gd
+res://scenes/player.tscn
+res://scripts/game_state.gd
+res://workout_panel.tscn
+res://scenes/workout_panel.tscn
+res://scenes/workout_panel.gd
+res://scripts/workout_panel.gd

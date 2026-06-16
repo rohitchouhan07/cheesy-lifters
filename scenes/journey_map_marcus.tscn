@@ -4,14 +4,19 @@
 [ext_resource type="Texture2D" uid="uid://cpa46hjtjtdhi" path="res://ChatGPT Image May 31, 2026, 07_54_32 PM.png" id="2_7ue61"]
 [ext_resource type="AudioStream" uid="uid://ccaibor6oqlnd" path="res://select_player.wav" id="3_7ue61"]
 [ext_resource type="FontFile" uid="uid://uryllf3ibcga" path="res://PeaberryMono.ttf" id="3_da86h"]
+[ext_resource type="PackedScene" uid="uid://b7et1f3posue0" path="res://scenes/station1.tscn" id="3_fnipa"]
+[ext_resource type="PackedScene" uid="uid://c1uki6i5nwf61" path="res://scenes/station2.tscn" id="4_2j08v"]
 
 [node name="JourneyMap" type="Control" unique_id=392768853]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_top = 53.0
+offset_bottom = 53.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 1
 script = ExtResource("1_lxmlr")
 
 [node name="BackgroundImage" type="Sprite2D" parent="." unique_id=1093360152]
@@ -19,11 +24,23 @@ position = Vector2(359, 639)
 scale = Vector2(0.7838428, 0.8058656)
 texture = ExtResource("2_7ue61")
 
+[node name="Station" parent="." unique_id=897830024 groups=["stations"] instance=ExtResource("3_fnipa")]
+position = Vector2(294, -146)
+scale = Vector2(0.25, 0.25)
+
+[node name="Station2" parent="." unique_id=14621147 groups=["stations"] instance=ExtResource("4_2j08v")]
+position = Vector2(204, 86)
+scale = Vector2(0.25, 0.25)
+
 [node name="Margin" type="MarginContainer" parent="." unique_id=370850841]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 1.0
+offset_top = -69.0
+offset_right = 1.0
+offset_bottom = -69.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/margin_left = 20
@@ -60,6 +77,7 @@ clip_contents = true
 custom_minimum_size = Vector2(0, 320)
 layout_mode = 2
 size_flags_vertical = 3
+mouse_filter = 1
 
-[node name="BackButton" type="AudioStreamPlayer" parent="." unique_id=235960180]
+[node name="BackButtonSound" type="AudioStreamPlayer" parent="." unique_id=235960180]
 stream = ExtResource("3_7ue61")

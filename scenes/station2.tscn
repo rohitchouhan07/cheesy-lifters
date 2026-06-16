@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://c1uki6i5nwf61"]
+
+[ext_resource type="Script" uid="uid://ifmret2u6f6o" path="res://scripts/station.gd" id="1_q3pck"]
+[ext_resource type="Texture2D" uid="uid://c7ls72gdpiwiw" path="res://milestone_2.png" id="1_ulmw8"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ulmw8"]
+
+[node name="Station" type="Node2D" unique_id=14621147]
+script = ExtResource("1_q3pck")
+workout_id = 1
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=216700769]
+position = Vector2(374, 681)
+texture = ExtResource("1_ulmw8")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1933330003]
+position = Vector2(374, 681)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=627754107]
+position = Vector2(-10, 51)
+scale = Vector2(30.000008, 30.000008)
+shape = SubResource("CircleShape2D_ulmw8")

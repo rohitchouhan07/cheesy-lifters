@@ -39,6 +39,64 @@ const JOURNEY_NODES: Array[Dictionary] = [
 	{"id": "legacy", "title": "Coach others", "order": 4},
 ]
 
+# game_state.gd
+const WORKOUTS: Array[Dictionary] = [
+	{
+		"id": 0,
+		"title": "Day 1 — Chest Push",
+		"exercises": [
+			{
+				"name": "Bench Press",
+				"sets": 4,
+				"reps": "8-10",
+				"rest": "90s",
+				"description": "Keep your back flat, grip slightly wider than shoulder width"
+			},
+			{
+				"name": "Incline DB Press",
+				"sets": 3,
+				"reps": "10-12",
+				"rest": "60s",
+				"description": "45 degree incline, control the descent"
+			},
+			{
+				"name": "Cable Fly",
+				"sets": 3,
+				"reps": "12-15",
+				"rest": "45s",
+				"description": "Squeeze at the centre, slight bend in elbows"
+			},
+		]
+	},
+	{
+		"id": 1,
+		"title": "Day 2 — Back Pull",
+		"exercises": [
+			{
+				"name": "Deadlift",
+				"sets": 4,
+				"reps": "6-8",
+				"rest": "120s",
+				"description": "Neutral spine, drive through the floor"
+			},
+			{
+				"name": "Pull Ups",
+				"sets": 3,
+				"reps": "8-10",
+				"rest": "90s",
+				"description": "Full range of motion, dead hang at bottom"
+			},
+			{
+				"name": "Seated Cable Row",
+				"sets": 3,
+				"reps": "10-12",
+				"rest": "60s",
+				"description": "Elbows close to body, squeeze shoulder blades"
+			},
+		]
+	},
+]
+
 var selected_character_id: String = ""
 ## Highest milestone index reached (0 = only start cleared). Hook to your gameplay.
 var journey_progress_index: int = 0

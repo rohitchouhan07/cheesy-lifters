@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://bbm7lwjw4pewn"]
+
+[ext_resource type="Script" uid="uid://cirbou3j04a8f" path="res://scripts/workout_panel.gd" id="1_i4jbu"]
+[ext_resource type="FontFile" uid="uid://uryllf3ibcga" path="res://PeaberryMono.ttf" id="2_exro6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bcg0v"]
+bg_color = Color(18.68, 14.85, 13.527, 0.616)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.1029009, 0.5866495, 0.49973363, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_44w2n"]
+bg_color = Color(0.16862746, 0.1764706, 0.25882354, 1)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+corner_detail = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cj1d8"]
+
+[node name="PopupPanel" type="PopupPanel" unique_id=1566800272]
+oversampling_override = 1.0
+initial_position = 1
+size = Vector2i(600, 903)
+visible = true
+theme_override_styles/panel = SubResource("StyleBoxFlat_bcg0v")
+script = ExtResource("1_i4jbu")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=396272461]
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 596.0
+offset_bottom = 899.0
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=552996]
+layout_mode = 2
+text = "Workout Title"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer" unique_id=460263319]
+custom_minimum_size = Vector2(500, 800)
+layout_mode = 2
+
+[node name="ExerciseList" type="VBoxContainer" parent="VBoxContainer/ScrollContainer" unique_id=985253093]
+custom_minimum_size = Vector2(500, 800)
+layout_mode = 2
+
+[node name="StartButton" type="Button" parent="VBoxContainer" unique_id=1957726331]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 52)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_exro6")
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxFlat_44w2n")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_cj1d8")
+disabled = true
+text = "Start"

@@ -1,6 +1,6 @@
 extends Control
 
-@onready var continue_button: Button = $ContinueButton  # adjust name to match yours
+@onready var continue_button: Button = $ContinueButton
 
 var _cards: Array = []
 
@@ -29,4 +29,4 @@ func _on_continue_pressed() -> void:
 	await $BeginJourney.finished
 	
 	if GameState.selected_character_id == "marcus":
-		get_tree().change_scene_to_file.call_deferred("res://scenes/journey_map_marcus.tscn")
+		get_tree().change_scene_to_file("res://scenes/journey_map_marcus.tscn")
